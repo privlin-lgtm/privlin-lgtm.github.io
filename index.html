@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paul Rivlin · Full-stack software engineer</title>
+  <meta name="description" content="Paul Rivlin, full-stack engineer since 1994. React, TypeScript and Node web apps with AI features, built and tested end to end. Projects, CV and contact.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://privlin-lgtm.github.io/">
+  <meta property="og:title" content="Paul Rivlin · Full-stack software engineer">
+  <meta property="og:description" content="Full-stack engineer since 1994. Four projects from the Developers Institute Full Stack with AI course, LaunchCheck first.">
+  <meta property="og:image" content="https://privlin-lgtm.github.io/assets/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://privlin-lgtm.github.io/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23111A2E'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='16' fill='%23F2994A'%3EPR%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link visually-hidden-focusable btn btn-go position-absolute m-2" href="#main">Skip to content</a>
+
+  <nav class="navbar navbar-expand-lg sticky-top on-navy" data-bs-theme="dark" aria-label="Main">
+    <div class="container-xxl">
+      <a class="navbar-brand" href="#top">Paul Rivlin</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto me-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-go my-2 my-lg-0" href="Paul-Rivlin-CV.pdf" download>Download CV</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero on-navy" id="top">
+    <div class="container-xxl hero-text">
+      <h1>Paul Rivlin</h1>
+      <p class="hero-title">Full-stack software engineer · TypeScript, React, Node · LLM applications</p>
+      <p>I've been writing software professionally since 1994, from C# and .NET to TypeScript and React. Today I design and ship complete web products, with the tests that prove they work, and I spent six years in fintech connecting customers to banking and payment systems.</p>
+      <p>I plan each change, direct AI coding tools to build it, and review and test every line before it ships.</p>
+      <p class="hero-job">Available for fixed-scope builds through Yanshuf Studio, and open to the right full-stack role.</p>
+      <div class="buttons mt-4">
+        <a class="btn btn-line" href="https://github.com/privlin-lgtm">GitHub</a>
+        <a class="btn btn-line" href="https://www.linkedin.com/in/paulrivlin/">LinkedIn</a>
+        <a class="btn btn-go" href="Paul-Rivlin-CV.pdf" download>Download CV</a>
+      </div>
+    </div>
+    <img class="hero-photo" src="assets/paul-rivlin.jpg" alt="Paul Rivlin" width="1080" height="1080">
+  </header>
+
+  <main id="main">
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container-xxl">
+        <h2 class="section-title" id="projects-title">Projects</h2>
+        <p class="lead mb-5">Four projects from the Developers Institute Full Stack with AI course. Click a card for the story behind it.</p>
+
+        <div class="projects">
+          <article class="project project-wide">
+            <div class="project-image">
+              <div class="to-come"><strong>LaunchCheck</strong>Screenshot coming soon</div>
+            </div>
+            <div class="project-body">
+              <span class="badge-note">Final project</span>
+              <h3>LaunchCheck</h3>
+              <p>A safety check before you launch an app built with AI tools: leaked keys, missing security headers and open database tables, with one score.</p>
+              <ul class="chips" aria-label="Tools">
+                <li>React</li><li>TypeScript</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>Claude API</li><li>Passkeys</li>
+              </ul>
+              <button class="btn btn-line stretched-link" type="button" data-bs-toggle="modal" data-bs-target="#launchcheck">Read more<span class="visually-hidden"> about LaunchCheck</span></button>
+            </div>
+          </article>
+
+          <article class="project project-wide project-flip">
+            <div class="project-image">
+              <img src="assets/or-zarua-calendar.png" alt="Or Zarua month view of the Hebrew calendar" width="588" height="1006" loading="lazy">
+            </div>
+            <div class="project-body">
+              <span class="badge-note">Hackathon winner · Live web app</span>
+              <h3>Or Zarua</h3>
+              <p>A private Hebrew calendar companion: dates, Shabbat times, zmanim and remembrances, in English and Hebrew, that works offline.</p>
+              <ul class="chips" aria-label="Tools">
+                <li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>PWA</li><li>Supabase</li><li>Paddle</li>
+              </ul>
+              <div class="then-now">
+                <div class="buttons">
+                  <a class="btn btn-line" href="https://privlin-lgtm.github.io/or-zarua-hackathon/">The hackathon version</a>
+                  <a class="btn btn-go" href="https://orzarua.app">What it became: orzarua.app</a>
+                </div>
+                <p>Since winning the hackathon I've kept going: Or Zarua is now a live product: it works offline, in English and Hebrew, and installs on a phone.</p>
+                <p><a href="https://github.com/privlin-lgtm/or-zarua-hackathon">Hackathon version on GitHub</a></p>
+              </div>
+              <button class="btn btn-line stretched-link" type="button" data-bs-toggle="modal" data-bs-target="#or-zarua">Read more<span class="visually-hidden"> about Or Zarua</span></button>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-image">
+              <img src="assets/cv-converter-result.png" alt="CV Converter result page for a German Lebenslauf" width="1280" height="1000" loading="lazy">
+            </div>
+            <div class="project-body">
+              <span class="badge-note">Hackathon</span>
+              <h3>CV Converter</h3>
+              <p>Rewrites a CV to another country's hiring norms and explains every change, with the source of each rule.</p>
+              <ul class="chips" aria-label="Tools">
+                <li>React</li><li>Redux Toolkit</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>Claude API</li>
+              </ul>
+              <button class="btn btn-line stretched-link" type="button" data-bs-toggle="modal" data-bs-target="#cv-converter">Read more<span class="visually-hidden"> about CV Converter</span></button>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-image">
+              <img src="assets/research-notebook-brief.png" alt="Research Notebook brief with ranked citations" width="1280" height="780" loading="lazy">
+            </div>
+            <div class="project-body">
+              <span class="badge-note">Mini-project</span>
+              <h3>Research Notebook</h3>
+              <p>An AI agent that researches a question across four MCP servers and writes a cited brief, changing its plan when a tool fails.</p>
+              <ul class="chips" aria-label="Tools">
+                <li>Python</li><li>Streamlit</li><li>MCP</li><li>FastMCP</li><li>Groq</li>
+              </ul>
+              <button class="btn btn-line stretched-link" type="button" data-bs-toggle="modal" data-bs-target="#research-notebook">Read more<span class="visually-hidden"> about Research Notebook</span></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section on-navy" id="mini-projects" aria-labelledby="minis-title">
+      <div class="container-xxl">
+        <h2 class="section-title" id="minis-title">Course mini-projects</h2>
+        <p class="lead">Fifteen smaller builds from the same course, in the order I made them. Each one opens its code on GitHub.</p>
+
+        <ul class="minis">
+          <li class="mini">
+            <span class="mini-week">Week 2</span>
+            <h3><a class="stretched-link" href="https://github.com/privlin-lgtm/di-bootcamp-mini-projects/tree/main/Week2/Day3">Tic Tac Toe (command line)</a></h3>
+            <p><strong>Goal:</strong> a two-player game in the terminal.</p>
+            <p><strong>Result:</strong> players take turns, bad moves are refused, and wins and ties are spotted.</p>
+            <p class="mini-tools">Python</p>
+          </li>
+          <li class="mini">
+            <span class="mini-week">Week 2</span>
+            <h3><a class="stretched-link" href="https://github.com/privlin-lgtm/di-bootcamp-mini-projects/tree/main/Week2/Day4">Hangman</a></h3>
+            <p><strong>Goal:</strong> a word-guessing game in the terminal.</p>
+            <p><strong>Result:</strong> guess by letter or whole word, with six wrong guesses and a drawn gallows.</p>
+            <p class="mini-tools">Python</p>
+          </li>
+          <li class="mini">
+            <span class="mini-week">Week 3</span>
+            <h3><a class="stretched-link" href="https://github.com/privlin-lgtm/di-bootcamp-mini-projects/tree/main/Week3/Day5/miniprojectcoloring">Coloring Squares</a></h3>
+            <p><strong>Goal:</strong> pick a colour and paint a grid.</p>
+            <p><strong>Result:</strong> 12 colours, a 15 by 15 grid and a clear button, one square per click.</p>
+            <p class="mini-tools">HTML, CSS, JavaScript</p>
+          </li>
+          <li class="mini">
+            <span class="mini-week">Week 3</span>
+            <h3><a class="stretched-link" href="https://github.com/privlin-lgtm/di-bootcamp-mini-projects/tree/main/Week3/Day5/miniprojectdrumset">Drum Kit</a></h3>
+            <p><strong>Goal:</strong> play drums with the mouse or the keyboard.</p>
+            <p><strong>Result:</strong> nine pads react to clicks and keys. The linked sound files no longer load, so it is silent for now.</p>
+            <p class="mini-tools">HTML, CSS, JavaScript</p>
+          </li>
+          <li class="mini">
+            <span class="mini-week">Week 4</span>
+            <h3><a class="stretched-link" href="https://github.com/privlin-lgtm/di-bootcamp-mini-projects/tree/main/Week4/Day6/mini-project">Coloring Squares, second version</a></h3>
+            <p><strong>Goal:</strong> draw on a grid by clicking and dragging.</p>
+            <p><strong>Result:</strong> a 20 by 24 board with 12 colours and a clear button.</p>
+            <p class="mini-tools">HTML, CSS, JavaScript</p>
+          </li>
+          <li class="mini">
+            <span class="mini-week">Week 5</span>
+            <h3><a class="stretched-link" href="https://github.com/privlin-lgtm/di-bootcamp-mini-projects/tree/main/Week5/Day2/mini-project">Quote Generator</a></h3>
+            <p><strong>Goal:</strong> show random quotes, never the same one twice in a row.</p>
+            <p><strong>Result:</strong> like a quote, count its words, add your own and filter by author.</p>
+            <p class="mini-tools">HTML, CSS, JavaScript</p>
+          </li>
+          <li class="mini">
+            <span class="mini-week">Week 5</span>
+            <h3><a class="stretched-link" href="https://github.com/privlin-lgtm/di-bootcamp-mini-projects/tree/main/Week5/Day3/MiniProject1">Robot Friends</a></h3>
+            <p><strong>Goal:</strong> build a card gallery from a list of data.</p>
+            <p><strong>Result:</strong> ten robot cards that filter as you type a name.</p>
+            <p class="mini-tools">HTML, CSS, JavaScript, RoboHash images</p>
+          </li>
+          <li class="mini">
+            <span class="mini-week">Week 5</span>
+            <h3><a class="stretched-link" href="https://github.com/privlin-lgtm/di-bootcamp-mini-projects/tree/main/Week5/Day3/miniproject2">Tic Tac Toe against the computer</a></h3>
+            <p><strong>Goal:</strong> play the computer as X or O.</p>
+            <p><strong>Result:</strong> easy picks random moves; hard uses the minimax algorithm.</p>
+            <p class="mini-tools">HTML, CSS, JavaScript</p>
+          </li>
+          <li class="mini">
+            <span class="mini-week">Week 6</span>
+            <h3><a class="stretched-link" href="https://github.com/privlin-lgtm/di-bootcamp-mini-projects/tree/main/Week6/Day3/miniprojectpokedex">Pokédex</a></h3>
+            <p><strong>Goal:</strong> look up Pokémon from a public API.</p>
+            <p><strong>Result:</strong> random, previous and next, with loading and error messages.</p>
+            <p class="mini-tools">HTML, CSS, JavaScript, PokéAPI</p>
+          </li>
+          <li class="mini">
+            <span class="mini-week">Week 6</span>
+            <h3><a class="stretched-link" href="https://github.com/privlin-lgtm/di-bootcamp-mini-projects/tree/main/Week6/Day3/miniprojectstarwars">Star Wars Character Viewer</a></h3>
+            <p><strong>Goal:</strong> show a random character from the Star Wars API.</p>
+            <p><strong>Result:</strong> height, gender, birth year and home world, with retries when a request fails.</p>
+            <p class="mini-tools">HTML, CSS, JavaScript, SWAPI, Font Awesome</p>
+          </li>
+          <li class="mini">
+            <span class="mini-week">Week 9</span>
+            <h3><a class="stretched-link" href="https://github.com/privlin-lgtm/di-bootcamp-mini-projects/tree/main/Week9/Day6/mini-project">The Fact File</a></h3>
+            <p><strong>Goal:</strong> a server-rendered site built from an RSS feed.</p>
+            <p><strong>Result:</strong> the latest posts, with search by title or category and a five-minute cache.</p>
+            <p class="mini-tools">Node.js, Express, EJS, rss-parser, Bootstrap</p>
+          </li>
+          <li class="mini">
+            <span class="mini-week">Week 11</span>
+            <h3><a class="stretched-link" href="https://github.com/privlin-lgtm/di-bootcamp-mini-projects/tree/main/Week11/Day6/Miniproject%20Landing%20page%20using%20react">Company landing page</a></h3>
+            <p><strong>Goal:</strong> a responsive one-page layout in React.</p>
+            <p><strong>Result:</strong> about, values, mission and contact sections with placeholder text. The form is layout only.</p>
+            <p class="mini-tools">React, Vite, Font Awesome</p>
+          </li>
+          <li class="mini">
+            <span class="mini-week">Week 12</span>
+            <h3><a class="stretched-link" href="https://github.com/privlin-lgtm/di-bootcamp-mini-projects/tree/main/Week12/Day4/miniproject">Error boundaries</a></h3>
+            <p><strong>Goal:</strong> stop one broken component from taking down the whole page.</p>
+            <p><strong>Result:</strong> only the failing paragraph shows an error, and tests cover it. Built on the course's starter project.</p>
+            <p class="mini-tools">React, React-Bootstrap, axios, Sass, Vitest, Testing Library</p>
+          </li>
+          <li class="mini">
+            <span class="mini-week">Week 12</span>
+            <h3><a class="stretched-link" href="https://github.com/privlin-lgtm/di-bootcamp-mini-projects/tree/main/Week12/Day6/miniproject">Posts and users lists</a></h3>
+            <p><strong>Goal:</strong> load API data in React class components.</p>
+            <p><strong>Result:</strong> 100 posts and ten users listed from the JSONPlaceholder sample API.</p>
+            <p class="mini-tools">React, Vite, JSONPlaceholder</p>
+          </li>
+          <li class="mini">
+            <span class="mini-week">Week 13</span>
+            <h3><a class="stretched-link" href="https://github.com/privlin-lgtm/di-bootcamp-mini-projects/tree/main/Week13/Day2/mini_project">Weatherly</a></h3>
+            <p><strong>Goal:</strong> a weather app with search and favourites.</p>
+            <p><strong>Result:</strong> city search, a five-day forecast and saved favourites, with demo data when there is no API key.</p>
+            <p class="mini-tools">React, React Router, Bootstrap, AccuWeather API, Vitest</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container-xxl">
+        <h2 class="section-title" id="skills-title">Skills</h2>
+        <dl class="skills">
+          <div>
+            <dt>Languages</dt>
+            <dd><ul class="chips"><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>Python</li><li>C#</li></ul></dd>
+          </div>
+          <div>
+            <dt>Front end</dt>
+            <dd><ul class="chips"><li>React</li><li>Redux Toolkit</li><li>Next.js</li><li>Tailwind CSS</li><li>right-to-left interfaces</li><li>PWA</li></ul></dd>
+          </div>
+          <div>
+            <dt>Back end and data</dt>
+            <dd><ul class="chips"><li>Node.js</li><li>Express</li><li>REST APIs</li><li>PostgreSQL (Neon, Supabase)</li></ul></dd>
+          </div>
+          <div>
+            <dt>AI</dt>
+            <dd><ul class="chips"><li>Claude API</li><li>structured output</li><li>agentic RAG</li><li>MCP</li></ul></dd>
+          </div>
+          <div>
+            <dt>Quality and delivery</dt>
+            <dd><ul class="chips"><li>Vitest</li><li>Playwright</li><li>GitHub Actions</li><li>Vercel</li><li>Render</li></ul></dd>
+          </div>
+          <div>
+            <dt>Payments</dt>
+            <dd><ul class="chips"><li>Paddle</li><li>payment integrations</li></ul></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section pt-0" id="education" aria-labelledby="education-title">
+      <div class="container-xxl">
+        <h2 class="section-title" id="education-title">Education</h2>
+        <ul class="schools">
+          <li>
+            <span class="schools-dates">May to December 2026</span>
+            <div>
+              <h3>Developers Institute</h3>
+              <p><strong>Full Stack with AI, part-time</strong></p>
+              <p>Full-stack web development with AI: React, Node and Express, SQL, and building with LLMs and agents. Two hackathons and a final project, all on this page.</p>
+              <p>Certificate on completion, December 2026.</p>
+            </div>
+          </li>
+          <li>
+            <span class="schools-dates">1990 to 1991</span>
+            <div>
+              <h3>University of York</h3>
+              <p><strong>Postgraduate Diploma in Biological Computation</strong></p>
+              <p>A computer science conversion course for science graduates, and where my software career started.</p>
+            </div>
+          </li>
+          <li>
+            <span class="schools-dates">1986 to 1990</span>
+            <div>
+              <h3>University of Leeds</h3>
+              <p><strong>BSc Agricultural Science (Animal Science)</strong></p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container-xxl">
+        <h2 class="section-title" id="contact-title">Get in touch</h2>
+        <p>For a project, a role or a question about anything on this page, send me a message and I'll reply within a couple of working days.</p>
+        <a class="btn btn-navy btn-lg my-3" href="https://www.linkedin.com/in/paulrivlin/">Message me on LinkedIn</a>
+        <p class="mb-0">Or find me at <a href="https://yanshufstudio.com">yanshufstudio.com</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer on-navy">
+    <div class="container-xxl">
+      <p>Yanshuf Studio · Rehovot · © 2026 Paul Rivlin</p>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="launchcheck" tabindex="-1" aria-labelledby="launchcheck-title" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable modal-fullscreen-sm-down">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title" id="launchcheck-title">LaunchCheck</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <h3>Why I built it</h3>
+          <p>Founders and small businesses now ship web apps built with tools like Lovable, Bolt and Cursor, and those apps often go live with the same three mistakes: a secret key committed to the code, missing security headers, and a database table anyone can read. The owner usually can't tell. I already offer a pre-launch code check through my studio, so LaunchCheck is the automated first pass of my own service.</p>
+
+          <h3>Tools and time</h3>
+          <ul>
+            <li>React 19, TypeScript and Redux Toolkit on Vercel; Node.js and Express 5 on Render; PostgreSQL on Neon.</li>
+            <li>The GitHub API (to read the repo), the Supabase REST API (to test tables), SimpleWebAuthn (passkey sign-in), and the Claude API for the plain-English summary.</li>
+            <li>About three weeks part-time, from 25 Nov to the feature freeze on 13 Dec 2026. Every change went through its own branch and pull request: 26 pull requests merged by 17 Dec.</li>
+          </ul>
+
+          <h3>What was hard</h3>
+          <ul>
+            <li><strong>Fetching any address a user types, safely.</strong> A tool that fetches a user's URL could be pointed at its own server's private network. Every address is checked at the moment the connection opens, and again on every redirect.</li>
+            <li><strong>Holding no secrets.</strong> Secret Supabase keys are refused at the door and never stored. The GitHub token is only ever sent to api.github.com, and private repos are refused in code even if the token could read them.</li>
+            <li><strong>Finding the visitor's real address behind Vercel's proxy,</strong> so log-in limits count the right person. I tested which headers could be faked on the live site before choosing one.</li>
+            <li><strong>A score that never looks clean when a check fails.</strong> If any check fails or doesn't run, the scan gets no score at all, not a perfect one.</li>
+          </ul>
+
+          <h3>What I learned</h3>
+          <ul>
+            <li>The checks should find the problems and the AI should only explain them. Pattern rules give the same answer every time and can be tested; the model only ever sees the findings, never the code.</li>
+            <li>Have your work checked by someone with no stake in it. An independent review of the repo before the freeze found two real problems that my own tests had missed, and each fix started with a test that failed.</li>
+            <li>Security limits are easier to build in from day one than to bolt on: your own app only, read-only, and an ownership tick before the repo or database is touched.</li>
+          </ul>
+
+          <h3>Links</h3>
+          <div class="buttons">
+            <a class="btn btn-go" href="https://launchcheck-kappa.vercel.app">Live app</a>
+            <a class="btn btn-line" href="https://github.com/privlin-lgtm/launchcheck">GitHub repo</a>
+          </div>
+          <p class="small-print">The API runs on a free server that sleeps when idle, so the first load can take up to a minute.</p>
+
+          <h3>Screenshots and video</h3>
+          <figure>
+            <div class="to-come">Video coming soon</div>
+            <figcaption>The two-minute demo.</figcaption>
+          </figure>
+          <figure>
+            <div class="to-come">Screenshot coming soon</div>
+            <figcaption>Add an app: repo, live site and, for Supabase apps, the project's public key.</figcaption>
+          </figure>
+          <figure>
+            <div class="to-come">Screenshot coming soon</div>
+            <figcaption>A scan's findings, each with a severity, and one score out of 100.</figcaption>
+          </figure>
+          <figure>
+            <div class="to-come">Screenshot coming soon</div>
+            <figcaption>The plain-English summary with fix steps.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="or-zarua" tabindex="-1" aria-labelledby="or-zarua-title" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable modal-fullscreen-sm-down">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title" id="or-zarua-title">Or Zarua</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <h3>Why I built it</h3>
+          <p>I wanted one place for Hebrew dates, Shabbat times and family remembrances such as yahrzeits that works on any device, offline, and keeps those names private.</p>
+
+          <h3>Tools and time</h3>
+          <ul>
+            <li>React 19, TypeScript, Vite 7 and Tailwind CSS v4, with i18next for English and Hebrew and full right-to-left layout.</li>
+            <li><code>@hebcal/core</code> for date maths on the device, so it works offline; Zod to validate stored data; Vitest and Playwright for tests.</li>
+            <li>Supabase as an optional, encrypted sync relay; installable as a PWA; Premium upgrade through Paddle; hosted on Vercel.</li>
+            <li>Started on 7 Aug 2026 for the DI hackathon and built on since; over 480 commits.</li>
+          </ul>
+
+          <h3>What was hard</h3>
+          <ul>
+            <li>Getting the Hebrew date right after sunset, on the device, without a network.</li>
+            <li>Right-to-left layout throughout the app, not only in the text.</li>
+            <li>Sync that the server can't read: entries are encrypted in the browser under a passphrase that never leaves the device.</li>
+            <li>Taking real payments on the web: the Premium upgrade and what it unlocks, tested end to end on the live site.</li>
+          </ul>
+
+          <h3>What I learned</h3>
+          <ul>
+            <li>Privacy is a design decision, not a setting: the app works fully without an account, and nothing readable leaves the browser.</li>
+            <li>Offline-first changes everything downstream, from how dates are calculated to how a sync conflict is handled.</li>
+          </ul>
+
+          <h3>Links</h3>
+          <div class="buttons">
+            <a class="btn btn-go" href="https://orzarua.app">Live app</a>
+            <a class="btn btn-line" href="https://privlin-lgtm.github.io/or-zarua-hackathon/">The hackathon version</a>
+            <a class="btn btn-line" href="https://github.com/privlin-lgtm/or-zarua-hackathon">Hackathon GitHub repo</a>
+          </div>
+          <p class="small-print">Live product: source private (a Yanshuf Studio product). Happy to walk you through the code.</p>
+
+          <h3>Screenshots</h3>
+          <figure>
+            <img src="assets/or-zarua-calendar.png" alt="Month view with parashot and holidays." width="588" height="1006" loading="lazy">
+            <figcaption>Month view with parashot and holidays.</figcaption>
+          </figure>
+          <div class="figure-pair">
+            <figure>
+              <img src="assets/or-zarua-shabbat.png" alt="Shabbat times for a chosen location." width="364" height="799" loading="lazy">
+              <figcaption>Shabbat times for a chosen location.</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/or-zarua-shabbat-he.png" alt="The same screen in Hebrew, laid out right to left." width="364" height="760" loading="lazy">
+              <figcaption>The same screen in Hebrew, laid out right to left.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="cv-converter" tabindex="-1" aria-labelledby="cv-converter-title" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable modal-fullscreen-sm-down">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title" id="cv-converter-title">CV Converter</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <h3>Why I built it</h3>
+          <p>Israelis applying abroad need a US résumé, a UK CV or a German Lebenslauf, and newcomers to Israel need the opposite. The rules differ on photos, dates of birth, army service, length and even paper size, and most people don't know them. CV Converter rewrites the CV and shows which rule caused each change, and where that rule comes from.</p>
+
+          <h3>Tools and time</h3>
+          <ul>
+            <li>TypeScript; React 19 with Redux Toolkit and React Router on Vite; Node.js and Express 5; PostgreSQL with Knex for the country rules.</li>
+            <li>The Claude API with structured output and a hand-written JSON schema; Zod for validation; Vitest, Testing Library and supertest; GitHub Actions for CI.</li>
+            <li>Started 13 Oct; built during the DI hackathon, 15 to 20 Oct 2026, solo, one pull request per milestone.</li>
+          </ul>
+
+          <h3>What was hard</h3>
+          <ul>
+            <li>Keeping the rules out of the model: every rule and its source comes from the database, and plain-code checks mark each rule Pass or Flagged on the result.</li>
+            <li>Storing nothing from a CV, anywhere: no table, file or browser storage.</li>
+            <li>Country layouts, such as the German date column, personal details block and signature line, printed on A4 or US Letter as each country expects.</li>
+            <li>Scoping honestly: file upload was dropped at the 18 Oct time box, and pasting a CV still works.</li>
+          </ul>
+
+          <h3>What I learned</h3>
+          <ul>
+            <li>When accuracy matters, the model should do the rewriting and plain code should do the checking.</li>
+            <li>A time box is a decision tool: cutting upload on day four is why the rest shipped on time.</li>
+          </ul>
+
+          <h3>Links</h3>
+          <div class="buttons">
+            <a class="btn btn-go" href="https://cv-converter-three.vercel.app">Live app</a>
+            <a class="btn btn-line" href="https://github.com/privlin-lgtm/cv-converter">GitHub repo</a>
+          </div>
+
+          <h3>Screenshots and video</h3>
+          <figure>
+            <video controls preload="none" poster="assets/cv-converter-demo.jpg" width="1280" height="720" aria-label="CV Converter demo, two minutes, with captions on screen">
+              <source src="assets/cv-converter-demo.mp4" type="video/mp4">
+            </video>
+            <figcaption>The two-minute demo.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/cv-converter-result.png" alt="An Israeli CV rewritten as a German Lebenslauf: the CV with its date column, and the rule checks beside it." width="1280" height="1000" loading="lazy">
+            <figcaption>An Israeli CV rewritten as a German Lebenslauf: the CV with its date column, and the rule checks beside it.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="research-notebook" tabindex="-1" aria-labelledby="research-notebook-title" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable modal-fullscreen-sm-down">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title" id="research-notebook-title">Research Notebook</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <h3>Why I built it</h3>
+          <p>The Week 18 brief was an agent that uses real tools. I wanted one that does something I'd use: find recent papers on a topic, rank them, and save a short brief with clean citations, without falling over when one source is down.</p>
+
+          <h3>Tools and time</h3>
+          <ul>
+            <li>Python and Streamlit; Groq or a local model through Ollama; four MCP servers: arXiv search, web fetch, a filesystem limited to one folder, and a server of my own built with FastMCP.</li>
+            <li>My server adds three tools the others don't offer: <code>rank_sources</code>, <code>clean_citations</code> (markdown, APA or BibTeX, with duplicates merged) and <code>brief_outline</code>.</li>
+            <li>19 to 21 Nov 2026, four merged pull requests; passed the DI grading bot.</li>
+          </ul>
+
+          <h3>What was hard</h3>
+          <ul>
+            <li>The agent kept running out of steps before it saved the brief. A step budget in the prompt and a wrap-up nudge near the limit fixed it.</li>
+            <li>Tools answer in different shapes, so every result is passed back to the model in one form, and errors come back as plain messages it has to plan around.</li>
+          </ul>
+
+          <h3>What I learned</h3>
+          <ul>
+            <li>An agent is only as reliable as its worst tool, so plan for failure first: fallbacks, clear errors and a limit on steps.</li>
+            <li>Tests for an agent can be written without a model, with a rule-based stand-in planner.</li>
+          </ul>
+
+          <h3>Links</h3>
+          <div class="buttons">
+            <a class="btn btn-go" href="https://github.com/privlin-lgtm/research-notebook">GitHub repo</a>
+          </div>
+          <p class="small-print">Runs locally; a sample brief is below.</p>
+
+          <h3>Screenshots</h3>
+          <figure>
+            <div class="to-come">Recording coming soon</div>
+            <figcaption>A research run: the agent's tool calls across the four servers.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/research-notebook-brief.png" alt="The saved brief with ranked, de-duplicated citations." width="1280" height="780" loading="lazy">
+            <figcaption>The saved brief with ranked, de-duplicated citations.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <script>
+    const menu = document.getElementById("menu");
+    const menuButton = document.querySelector(".navbar-toggler");
+    menu.addEventListener("show.bs.collapse", () => menuButton.setAttribute("aria-label", "Close menu"));
+    menu.addEventListener("hide.bs.collapse", () => menuButton.setAttribute("aria-label", "Open menu"));
+    menu.addEventListener("click", (event) => {
+      if (event.target.closest("a") && menu.classList.contains("show")) bootstrap.Collapse.getInstance(menu).hide();
+    });
+    document.addEventListener("hide.bs.modal", (event) => event.target.querySelector("video")?.pause());
+  </script>
+</body>
+</html>
